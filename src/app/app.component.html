@@ -1,0 +1,9 @@
+<app-progress-loader />
+<app-toaster />
+@if (status !== 'AUTH_IN_PROGRESS') {
+  <router-outlet></router-outlet>
+}
+
+@if (status === 'AUTH_IN_PROGRESS') {
+  <app-loading-screen></app-loading-screen>
+}
